@@ -24,4 +24,4 @@ See [development.md](./development.md) for setup. Copy `.env.example` to `.env` 
 
 ## Credits
 
-Built on the [Full Stack FastAPI Template](https://github.com/fastapi/full-stack-fastapi-template) by Sebastián Ramírez and contributors, which provides the login system, database setup and base interface. It is used under the MIT licence; see [LICENSE](./LICENSE).
+Built on the [Full Stack FastAPI Template](https://github.com/fastapi/full-stack-fastapi-template) by Sebastián Ramírez and contributors, which provides the login system, database setup and base interface. It is used under the MIT licence; see [THIRD_PARTY_LICENSES.md](./THIRD_PARTY_LICENSES.md).

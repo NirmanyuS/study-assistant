@@ -1,3 +1,10 @@
+# Third-party licences
+
+This project is built on the [Full Stack FastAPI Template](https://github.com/fastapi/full-stack-fastapi-template). The licence below covers the code that comes from it.
+
+## Full Stack FastAPI Template
+
+```text
 MIT License
 
 Copyright (c) 2019 Sebastián Ramírez
@@ -19,3 +26,4 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+```
