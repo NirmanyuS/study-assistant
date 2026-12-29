@@ -1,4 +1,4 @@
-# Third-party licences
+# Credits
 
 This project is built on the [Full Stack FastAPI Template](https://github.com/fastapi/full-stack-fastapi-template). The licence below covers the code that comes from it.
 
