@@ -20,7 +20,7 @@ A web app for asking questions about your own study notes. Upload your notes, as
 
 ## Running it locally
 
-See [development.md](./development.md) for setup. Replace every `changethis` value in `.env` before deploying, and never commit real passwords or API keys.
+See [development.md](./development.md) for setup. Copy `.env.example` to `.env` and replace every `changethis` value first. Git ignores `.env`; never commit real passwords or API keys.
 
 ## Credits
 
